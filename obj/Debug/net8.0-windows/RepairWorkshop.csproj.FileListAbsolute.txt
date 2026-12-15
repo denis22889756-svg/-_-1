@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\bin\Debug\net8.0-windows\RepairWorkshop.exe
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\bin\Debug\net8.0-windows\RepairWorkshop.deps.json
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\bin\Debug\net8.0-windows\RepairWorkshop.runtimeconfig.json
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\bin\Debug\net8.0-windows\RepairWorkshop.dll
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\bin\Debug\net8.0-windows\RepairWorkshop.pdb
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.dll
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\refint\RepairWorkshop.dll
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.pdb
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\ref\RepairWorkshop.dll
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWo.1E579D33.Up2Date
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.MainForm.resources
+C:\Users\Lenovo\Desktop\VUZ\Engeen\Kyrsovay\RepairWorkshop\obj\Debug\net8.0-windows\RepairWorkshop.csproj.GenerateResource.cache
